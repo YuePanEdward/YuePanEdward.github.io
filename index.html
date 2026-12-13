@@ -1,30 +1,484 @@
----
-layout: default
-robots: noindex
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yue Pan</title>
+  <meta name="description" content="Yue Pan (潘越). Apple. PhD from the University of Bonn. SLAM, 3D vision and spatial AI for robots.">
+  <meta name="author" content="Yue Pan">
+  <meta property="og:title" content="Yue Pan">
+  <meta property="og:description" content="Apple. SLAM, 3D vision and spatial AI for robots.">
+  <meta property="og:image" content="https://yuepanedward.github.io/images/profile.jpg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="images/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC&text=%E6%BD%98%E8%B6%8A&display=swap">
+  <link rel="stylesheet" href="style.css?v=9">
+</head>
+<body>
+<main>
 
-<div class="main-post-list">
+  <!-- ============ Header ============ -->
+  <section class="intro">
+    <div class="intro-text">
+      <h1>Yue Pan <span class="cn">潘越</span></h1>
+      <p>
+        I currently work at Apple.
+        I did my PhD at the <a href="https://www.ipb.uni-bonn.de/">Photogrammetry and Robotics Lab</a>, University of Bonn,
+        supervised by <a href="https://www.ipb.uni-bonn.de/people/cyrill-stachniss/">Cyrill Stachniss</a>.
+        Before that, I studied Geomatics Engineering at <a href="https://ethz.ch/en.html">ETH Zurich</a>
+        and <a href="https://en.whu.edu.cn/">Wuhan University</a>.
+        I have also interned at <a href="https://www.hesaitech.com/">Hesai</a>, <a href="https://www.sensetime.com/en">SenseTime</a>
+        and the <a href="https://www.ualberta.ca/">University of Alberta</a>.
+      </p>
+      <p>
+        My research focuses on how robots map and localize in the 3D world, and how these maps support downstream tasks.
+      </p>
+      <p class="links">
+        <a href="mailto:edward17018337@gmail.com">Email</a> &nbsp;/&nbsp;
+        <a href="https://scholar.google.com/citations?user=PUlWya8AAAAJ&hl=en">Google Scholar</a> &nbsp;/&nbsp;
+        <a href="https://github.com/YuePanEdward">GitHub</a> &nbsp;/&nbsp;
+        <a href="https://www.linkedin.com/in/yue-pan-59461b148/">LinkedIn</a>
+      </p>
+    </div>
+    <div class="intro-photo">
+      <img src="images/profile.jpg?v=4" alt="Yue Pan">
+      <p class="photo-credit">Photo by Mengjie</p>
+    </div>
+  </section>
 
-  <ol class="post-list">
-    {% for post in paginator.posts %}
-      <li>
-        <h2 class="post-list__post-title post-title"><a href="{{ site.baseurl }}{{ post.url }}" title="{{ post.title }}">{{ post.title }}</a></h2>
-        <p class="excerpt">{{ post.excerpt | strip_html }}&hellip;</p>
-        <div class="post-list__meta">
-            <time datetime="{{ post.date | date: "%Y-%m-%d %H:%M" }}" class="post-list__meta--date date">{{ post.date | date: "%-d %b %Y" }}</time>
-            {% if post.tags.size > 0 %}
-            &#8226; <span class="post-meta__tags">on {% for tag in post.tags %}<a href="{{ site.baseurl }}/tags/#{{ tag }}">{{ tag }}</a> {% endfor %}</span>
-            {% endif %}
+  <!-- ============ News ============ -->
+  <section>
+    <h2>News</h2>
+    <ul class="news">
+      <li><span class="date">Sep 2026</span> Defended my PhD at the University of Bonn, <em>summa cum laude</em>.</li>
+      <li><span class="date">Sep 2026</span> <a href="https://x.com/eccvconf/status/2097956328677216590">RAP</a> is a Best Paper Award Candidate at ECCV 2026.</li>
+      <li><span class="date">Jul 2026</span> Joined Apple Maps.</li>
+      <li><span class="date">Jun 2025</span> Selected as an <a href="https://sites.google.com/view/rsspioneers2025/participants">RSS Pioneer</a>; <a href="https://github.com/PRBonn/PINGS">PINGS</a> accepted to RSS 2025.</li>
+    </ul>
+  </section>
+
+  <!-- ============ Research ============ -->
+  <section>
+    <h2>Research</h2>
+    <p>
+      Some papers are <span class="hl">highlighted</span>. * denotes equal contribution.
+      Full list on <a href="https://scholar.google.com/citations?user=PUlWya8AAAAJ&hl=en">Google Scholar</a>.
+    </p>
+
+    <!-- To add a hover animation to any paper: add data-anim="img/anim/xxx.mp4" (or .gif) to its .teaser div. -->
+
+    <div class="pub">
+      <div class="teaser" data-anim="img/anim/thesis.mp4?v=2"><img src="img/teasers/thesis.jpg?v=2" alt="PhD thesis" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://bonndoc.ulb.uni-bonn.de/xmlui/bitstream/handle/20.500.11811/14570/9294.pdf">Neural Representations for Simultaneous Localization and Mapping</a>
+        <div class="authors"><b>Yue Pan</b></div>
+        <div class="venue"><em>PhD Thesis</em>, University of Bonn, 2026 &nbsp;(<em>summa cum laude</em>)</div>
+        <div class="venue">Committee: Prof. Cyrill Stachniss (supervisor), Prof. Stefan Leutenegger, Prof. Chris McCool</div>
+        <div class="plinks">
+          <a href="https://bonndoc.ulb.uni-bonn.de/xmlui/bitstream/handle/20.500.11811/14570/9294.pdf">thesis</a>
         </div>
-        <hr class="post-list__divider">
-      </li>
-    {% endfor %}
-  </ol>
+        <p class="tldr">A unified and scalable neural point representation for SLAM and downstream robotics tasks.</p>
+      </div>
+    </div>
 
-  <hr class="post-list__divider ">
+    <div class="pub highlight">
+      <div class="teaser" data-anim="img/anim/rap.mp4?v=2"><img src="img/teasers/rap.jpg?v=2" alt="RAP" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://register-any-point.github.io/">Register Any Point: Scaling 3D Point Cloud Registration by Flow Matching</a>
+        <div class="authors"><b>Yue Pan</b>, Tao Sun, Liyuan Zhu, Lucas Nunes, Iro Armeni, Jens Behley, Cyrill Stachniss</div>
+        <div class="venue"><em>ECCV</em>, 2026 &nbsp;<span class="award">Best Paper Award Candidate</span></div>
+        <div class="plinks">
+          <a href="https://register-any-point.github.io/">project</a> /
+          <a href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/pan2026eccv.pdf">paper</a> /
+          <a href="https://github.com/PRBonn/RAP">code</a> /
+          <a href="https://huggingface.co/spaces/YuePanEdward/RAP">demo</a> /
+          <a href="https://www.youtube.com/watch?v=URhLOXk8tHY">video</a>
+        </div>
+        <p class="tldr">Registers many point clouds at once by generating the registered scene with flow matching, and generalizes across sensors and scene scales.</p>
+      </div>
+    </div>
 
-  {% if paginator.previous_page or paginator.next_page %}
-      {% include pagination.html %}
-  {% endif %}
+    <div class="pub">
+      <div class="teaser" data-anim="img/anim/2dgs.mp4?v=2"><img src="img/teasers/2dgs.jpg?v=2" alt="2DGS-SLAM" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/zhong2026tro.pdf">Globally Consistent RGB-D SLAM with 2D Gaussian Splatting</a>
+        <div class="authors">Xingguang Zhong, <b>Yue Pan</b>, Liren Jin, Marija Popović, Jens Behley, Cyrill Stachniss</div>
+        <div class="venue"><em>T-RO</em>, 2026</div>
+        <div class="plinks">
+          <a href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/zhong2026tro.pdf">paper</a> /
+          <a href="https://github.com/PRBonn/2DGS-SLAM">code</a>
+        </div>
+        <p class="tldr">RGB-D SLAM with a 2D Gaussian splatting map, kept globally consistent with loop closure.</p>
+      </div>
+    </div>
 
-</div>
+    <div class="pub">
+      <div class="teaser" data-anim="img/anim/mono3d.mp4?v=2"><img src="img/teasers/mono3d.jpg?v=2" alt="Mono3DOrchard" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/wang2026jprs.pdf">UAV-based Monocular 3D Panoptic Mapping for Fruit Shape Completion in Orchard</a>
+        <div class="authors">Kaiwen Wang*, <b>Yue Pan</b>*, Federico Magistri, Lammert Kooistra, Cyrill Stachniss, Wensheng Wang, João Valente</div>
+        <div class="venue"><em>ISPRS JPRS</em>, 2026</div>
+        <div class="plinks">
+          <a href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/wang2026jprs.pdf">paper</a> /
+          <a href="https://github.com/Kaiwen-Robotics/Mono3DOrchard">code</a>
+        </div>
+        <p class="tldr">Panoptic 3D mapping of orchards from a single UAV camera, with shape completion of individual fruits.</p>
+      </div>
+    </div>
+
+    <div class="pub highlight">
+      <div class="teaser" data-anim="img/anim/pings.mp4?v=2"><img src="img/teasers/pings.jpg?v=2" alt="PINGS" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/pan2025rss.pdf">PINGS: Gaussian Splatting Meets Distance Fields within a Point-Based Implicit Neural Map</a>
+        <div class="authors"><b>Yue Pan</b>, Xingguang Zhong, Liren Jin, Louis Wiesmann, Marija Popović, Jens Behley, Cyrill Stachniss</div>
+        <div class="venue"><em>RSS</em>, 2025</div>
+        <div class="plinks">
+          <a href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/pan2025rss.pdf">paper</a> /
+          <a href="https://github.com/PRBonn/PINGS">code</a> /
+          <a href="https://youtu.be/bbAw_ZC_1fI">video</a>
+        </div>
+        <p class="tldr">A LiDAR-visual SLAM map that holds both a signed distance field and Gaussian splats, giving accurate geometry and photorealistic rendering from one compact representation.</p>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="teaser" data-anim="img/anim/activegs.mp4?v=3"><img src="img/teasers/activegs.jpg?v=2" alt="ActiveGS" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/jin2025ral.pdf">ActiveGS: Active Scene Reconstruction Using Gaussian Splatting</a>
+        <div class="authors">Liren Jin, Xingguang Zhong, <b>Yue Pan</b>, Jens Behley, Cyrill Stachniss, Marija Popović</div>
+        <div class="venue"><em>RA-L</em>, 2025</div>
+        <div class="plinks">
+          <a href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/jin2025ral.pdf">paper</a> /
+          <a href="https://github.com/dmar-bonn/active-gs">code</a>
+        </div>
+        <p class="tldr">A robot plans where to look next to reconstruct an unknown scene with Gaussian splatting.</p>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="teaser"><img src="img/teasers/enm_mcl.jpg?v=2" alt="ENM-MCL" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/kuang2025icra.pdf">Improving Indoor Localization Accuracy by Using an Efficient Implicit Neural Map Representation</a>
+        <div class="authors">Haofei Kuang, <b>Yue Pan</b>, Xingguang Zhong, Louis Wiesmann, Jens Behley, Cyrill Stachniss</div>
+        <div class="venue"><em>ICRA</em>, 2025</div>
+        <div class="plinks">
+          <a href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/kuang2025icra.pdf">paper</a> /
+          <a href="https://github.com/PRBonn/enm-mcl">code</a>
+        </div>
+        <p class="tldr">Monte Carlo localization with 2D LiDAR in an efficient implicit neural map, more accurate and faster than occupancy-grid baselines.</p>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="teaser"><img src="img/teasers/fruit_dataset.jpg?v=2" alt="Fruit shape completion dataset" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/magistri2025icra.pdf">A Dataset and Benchmark for Shape Completion of Fruits for Agricultural Robotics</a>
+        <div class="authors">Federico Magistri, Thomas Läbe, Elias Marks, Sumanth Nagulavancha, <b>Yue Pan</b>, Claus Smitt, Lasse Klingbeil, Michael Halstead, Heiner Kuhlmann, Chris McCool, Jens Behley, Cyrill Stachniss</div>
+        <div class="venue"><em>ICRA</em>, 2025</div>
+        <div class="plinks">
+          <a href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/magistri2025icra.pdf">paper</a> /
+          <a href="https://www.ipb.uni-bonn.de/data/shape_completion/index.html">dataset</a> /
+          <a href="https://github.com/PRBonn/shape_completion_toolkit">code</a>
+        </div>
+        <p class="tldr">A real-world dataset and benchmark for completing the 3D shape of partially observed fruits.</p>
+      </div>
+    </div>
+
+    <div class="pub highlight">
+      <div class="teaser" data-anim="img/anim/pin_slam.mp4?v=3"><img src="img/teasers/pin_slam.jpg?v=2" alt="PIN-SLAM" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/pan2024tro.pdf">PIN-SLAM: LiDAR SLAM Using a Point-Based Implicit Neural Representation for Achieving Global Map Consistency</a>
+        <div class="authors"><b>Yue Pan</b>, Xingguang Zhong, Louis Wiesmann, Thorbjörn Posewsky, Jens Behley, Cyrill Stachniss</div>
+        <div class="venue"><em>T-RO</em>, 2024</div>
+        <div class="plinks">
+          <a href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/pan2024tro.pdf">paper</a> /
+          <a href="https://github.com/PRBonn/PIN_SLAM">code</a> /
+          <a href="https://www.youtube.com/watch?v=jwuAkIwb2X8">video</a>
+        </div>
+        <p class="tldr">LiDAR SLAM with an elastic, point-based neural map that stays globally consistent after loop closure.</p>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="teaser" data-anim="img/anim/harvest.mp4?v=2"><img src="img/teasers/harvest.jpg?v=2" alt="Fruit harvesting" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/magistri2024ral.pdf">Improving Robotic Fruit Harvesting Within Cluttered Environments Through 3D Shape Completion</a>
+        <div class="authors">Federico Magistri, <b>Yue Pan</b>, Jake Bartels, Jens Behley, Cyrill Stachniss, Chris Lehnert</div>
+        <div class="venue"><em>RA-L</em>, 2024</div>
+        <div class="plinks">
+          <a href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/magistri2024ral.pdf">paper</a>
+        </div>
+        <p class="tldr">Completing the shape of partly occluded fruits improves grasp success of a real harvesting robot.</p>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="teaser"><img src="img/teasers/stair.jpg?v=2" alt="STAIR" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/jin2024iros.pdf">STAIR: Semantic-Targeted Active Implicit Reconstruction</a>
+        <div class="authors">Liren Jin, Haofei Kuang, <b>Yue Pan</b>, Cyrill Stachniss, Marija Popović</div>
+        <div class="venue"><em>IROS</em>, 2024</div>
+        <div class="plinks">
+          <a href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/jin2024iros.pdf">paper</a> /
+          <a href="https://github.com/dmar-bonn/stair">code</a>
+        </div>
+        <p class="tldr">Active view planning that focuses reconstruction on objects of a chosen semantic class.</p>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="teaser" data-anim="img/anim/4dndf.mp4?v=2"><img src="img/teasers/4dndf.jpg?v=2" alt="4dNDF" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/zhong2024cvpr.pdf">3D LiDAR Mapping in Dynamic Environments Using a 4D Implicit Neural Representation</a>
+        <div class="authors">Xingguang Zhong, <b>Yue Pan</b>, Cyrill Stachniss, Jens Behley</div>
+        <div class="venue"><em>CVPR</em>, 2024</div>
+        <div class="plinks">
+          <a href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/zhong2024cvpr.pdf">paper</a> /
+          <a href="https://github.com/PRBonn/4dNDF">code</a> /
+          <a href="https://youtu.be/pRNKRcTkxjs">video</a>
+        </div>
+        <p class="tldr">A 4D neural map that separates static and moving parts of the scene to build clean LiDAR maps.</p>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="teaser" data-anim="img/anim/homa.mp4?v=2"><img src="img/teasers/homa.jpg?v=2" alt="HoMa" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/pan2023iros.pdf">Panoptic Mapping with Fruit Completion and Pose Estimation for Horticultural Robots</a>
+        <div class="authors"><b>Yue Pan</b>, Federico Magistri, Thomas Läbe, Elias Marks, Claus Smitt, Chris McCool, Jens Behley, Cyrill Stachniss</div>
+        <div class="venue"><em>IROS</em>, 2023</div>
+        <div class="plinks">
+          <a href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/pan2023iros.pdf">paper</a> /
+          <a href="https://github.com/PRBonn/HortiMapping">code</a> /
+          <a href="https://www.youtube.com/watch?v=fSyHBhskjqA">video</a>
+        </div>
+        <p class="tldr">Panoptic mapping in greenhouses that completes each fruit's shape and estimates its pose for robotic harvesting.</p>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="teaser" data-anim="img/anim/locndf.mp4?v=2"><img src="img/teasers/locndf.jpg?v=2" alt="LocNDF" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/wiesmann2023ral-icra.pdf">LocNDF: Neural Distance Field Mapping for Robot Localization</a>
+        <div class="authors">Louis Wiesmann, Tiziano Guadagnino, Ignacio Vizzo, Nicky Zimmerman, <b>Yue Pan</b>, Haofei Kuang, Jens Behley, Cyrill Stachniss</div>
+        <div class="venue"><em>RA-L</em>, 2023</div>
+        <div class="plinks">
+          <a href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/wiesmann2023ral-icra.pdf">paper</a> /
+          <a href="https://github.com/PRBonn/LocNDF">code</a> /
+          <a href="https://youtu.be/-0idH21BpMI">video</a>
+        </div>
+        <p class="tldr">Neural distance fields learned from LiDAR scans, used for scan registration and Monte Carlo localization.</p>
+      </div>
+    </div>
+
+    <div class="pub highlight">
+      <div class="teaser" data-anim="img/anim/shine.mp4?v=3"><img src="img/teasers/shine.jpg?v=2" alt="SHINE-Mapping" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/zhong2023icra.pdf">SHINE-Mapping: Large-Scale 3D Mapping Using Sparse Hierarchical Implicit Neural Representations</a>
+        <div class="authors">Xingguang Zhong*, <b>Yue Pan</b>*, Jens Behley, Cyrill Stachniss</div>
+        <div class="venue"><em>ICRA</em>, 2023</div>
+        <div class="plinks">
+          <a href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/zhong2023icra.pdf">paper</a> /
+          <a href="https://github.com/PRBonn/SHINE_mapping">code</a> /
+          <a href="https://www.youtube.com/watch?v=jRqIupJgQZE">video</a>
+        </div>
+        <p class="tldr">Large-scale LiDAR mapping with neural features stored in a sparse octree, supporting incremental mapping.</p>
+      </div>
+    </div>
+
+    <div class="pub highlight">
+      <div class="teaser" data-anim="img/anim/voxfield.mp4?v=2"><img src="img/teasers/voxfield.jpg?v=2" alt="Voxfield" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/pan2022iros.pdf">Voxfield: Non-Projective Signed Distance Fields for Online Planning and 3D Reconstruction</a>
+        <div class="authors"><b>Yue Pan</b>, Yves Kompis, Luca Bartolomei, Ruben Mascaro, Cyrill Stachniss, Margarita Chli</div>
+        <div class="venue"><em>IROS</em>, 2022</div>
+        <div class="plinks">
+          <a href="https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/pan2022iros.pdf">paper</a> /
+          <a href="https://github.com/VIS4ROB-lab/voxfield">code</a> /
+          <a href="https://www.youtube.com/watch?v=JS_yeq-GR4A">video</a> /
+          <a href="https://ethz.ch/content/dam/ethz/special-interest/baug/igp/photogrammetry-remote-sensing-dam/documents/pdf/Student_Theses/2021/MA_YuePan.pdf">thesis</a>
+        </div>
+        <p class="tldr">More accurate signed distance fields for online reconstruction and collision-free path planning of aerial robots.</p>
+      </div>
+    </div>
+
+    <div class="pub highlight">
+      <div class="teaser" data-anim="img/anim/mulls.mp4?v=2"><img src="img/teasers/mulls.jpg?v=2" alt="MULLS" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://arxiv.org/abs/2102.03771">MULLS: Versatile LiDAR SLAM via Multi-Metric Linear Least Square</a>
+        <div class="authors"><b>Yue Pan</b>, Pengchuan Xiao, Yujie He, Zhenlei Shao, Zesong Li</div>
+        <div class="venue"><em>ICRA</em>, 2021</div>
+        <div class="plinks">
+          <a href="https://arxiv.org/abs/2102.03771">paper</a> /
+          <a href="https://github.com/YuePanEdward/MULLS">code</a> /
+          <a href="https://www.youtube.com/watch?v=85bGD55e3-0">video</a>
+        </div>
+        <p class="tldr">A real-time LiDAR SLAM system built on multi-metric linear least-squares ICP, developed at Hesai and working with many LiDAR types.</p>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="teaser"><img src="img/teasers/drone_tracking.jpg?v=2" alt="Drone tracking with a total station" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://ethz.ch/content/dam/ethz/special-interest/baug/igp/photogrammetry-remote-sensing-dam/documents/pdf/Student_Theses/2021/IPA_YuePan.pdf">Measuring Drone Trajectory using Total Station with Visual Tracking</a>
+        <div class="authors"><b>Yue Pan</b></div>
+        <div class="venue"><em>Interdisciplinary Project</em>, ETH Zurich, 2021</div>
+        <div class="venue">Supervisors: Dr. Cenek Albl, Dr. Jemil Butt, Andreas Baumann-Ouyang, Prof. Konrad Schindler</div>
+        <div class="plinks">
+          <a href="https://ethz.ch/content/dam/ethz/special-interest/baug/igp/photogrammetry-remote-sensing-dam/documents/pdf/Student_Theses/2021/IPA_YuePan.pdf">report</a> /
+          <a href="https://github.com/YuePanEdward/drone-tracking-toolkits">code</a> /
+          <a href="https://github.com/CenekAlbl/drone-tracking-datasets">dataset</a>
+        </div>
+        <p class="tldr">A drone tracking dataset with centimeter-level ground truth from a total station, recorded by a synchronized network of ground cameras.</p>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="teaser"><img src="img/teasers/skyline.jpg?v=2" alt="Skyline context" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://www.sciencedirect.com/science/article/abs/pii/S0924271620301155">A Novel Skyline Context Descriptor for Rapid Localization of Terrestrial Laser Scans to Airborne Laser Scanning Point Clouds</a>
+        <div class="authors">Fuxun Liang, Bisheng Yang, Zhen Dong, Ronggang Huang, Yufang Zang, <b>Yue Pan</b></div>
+        <div class="venue"><em>ISPRS JPRS</em>, 2020</div>
+        <div class="plinks">
+          <a href="https://www.sciencedirect.com/science/article/abs/pii/S0924271620301155">paper</a>
+        </div>
+        <p class="tldr">Fast localization of ground-based laser scans within airborne point clouds using a skyline descriptor.</p>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="teaser" data-anim="img/anim/roadmarking.mp4?v=3"><img src="img/teasers/roadmarking.jpg?v=2" alt="Road markings" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://www.int-arch-photogramm-remote-sens-spatial-inf-sci.net/XLII-2-W13/1089/2019/">Automatic Road Markings Extraction, Classification and Vectorization from Mobile Laser Scanning Data</a>
+        <div class="authors"><b>Yue Pan</b>, Bisheng Yang, Shengfu Li, Hong Yang, Zhen Dong, Xue Yang</div>
+        <div class="venue"><em>ISPRS Archives</em>, 2019</div>
+        <div class="plinks">
+          <a href="https://www.int-arch-photogramm-remote-sens-spatial-inf-sci.net/XLII-2-W13/1089/2019/">paper</a> /
+          <a href="https://github.com/YuePanEdward/RoadMarkingExtraction">code</a>
+        </div>
+        <p class="tldr">Extracts, classifies and vectorizes road markings from mobile laser scanning point clouds.</p>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="teaser" data-anim="img/anim/ghicp.mp4?v=2"><img src="img/teasers/ghicp.jpg?v=2" alt="GH-ICP" loading="lazy"></div>
+      <div class="pub-text">
+        <a class="title" href="https://arxiv.org/abs/1808.03899">Iterative Global Similarity Points: A Robust Coarse-to-Fine Integration Solution for Pairwise 3D Point Cloud Registration</a>
+        <div class="authors"><b>Yue Pan</b>, Bisheng Yang, Fuxun Liang, Zhen Dong</div>
+        <div class="venue"><em>3DV</em>, 2018</div>
+        <div class="plinks">
+          <a href="https://arxiv.org/abs/1808.03899">paper</a> /
+          <a href="https://github.com/YuePanEdward/GH-ICP">code</a>
+        </div>
+        <p class="tldr">A coarse-to-fine registration method for terrestrial laser scans that needs no targets or initial guess.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Experience ============ -->
+  <!-- <section>
+    <h2>Experience</h2>
+    <ul class="cv">
+      <li><span class="date">2026 – now</span> <b>Apple</b></li>
+      <li><span class="date">2022 – 2026</span> <b>University of Bonn</b>, PhD student and research associate, Photogrammetry and Robotics Lab</li>
+      <li><span class="date">2024</span> <b>ETH Zurich</b>, visiting PhD student, Geosensors and Engineering Geodesy Group</li>
+      <li><span class="date">2020</span> <b>Hesai Technology</b>, research intern, LiDAR SLAM</li>
+      <li><span class="date">2019</span> <b>SenseTime</b>, research intern, HD maps for autonomous driving</li>
+      <li><span class="date">2018</span> <b>University of Alberta</b>, Mitacs Globalink research intern</li>
+    </ul>
+  </section> -->
+
+  <!-- ============ Awards ============ -->
+  <!-- <section>
+    <h2>Awards</h2>
+    <ul class="cv">
+      <li><span class="date">2026</span> <a href="https://x.com/eccvconf/status/2097956328677216590">ECCV Best Paper Award Candidate</a> (top 0.1% of submissions)</li>
+      <li><span class="date">2025</span> <a href="https://sites.google.com/view/rsspioneers2025/participants">RSS Pioneer</a> (33 selected worldwide)</li>
+      <li><span class="date">2022</span> <a href="https://www.geosuisse.ch/fileadmin/documents/Fuer_Mitglieder/Newsletter/2022/Masterpreis_2022-ETHZ-Bericht-Yue_Pan.pdf">GeoSuisse/IGS Prize</a> for an excellent master thesis and academic record, ETH Zurich</li>
+    </ul>
+  </section> -->
+
+  <!-- ============ Teaching ============ -->
+  <!-- <section>
+    <h2>Teaching</h2>
+    <ul class="cv">
+      <li>Teaching assistant, Mobile Sensing and Robotics; Machine Learning for Robotics and Computer Vision (University of Bonn)</li>
+      <li>Supervised 5 master theses and projects (University of Bonn)</li>
+    </ul>
+  </section> -->
+
+  <footer>
+    Design inspired by <a href="https://jonbarron.info/">Jon Barron</a>. Last updated December 2026.
+  </footer>
+</main>
+
+<script>
+  // Teaser animations: any .teaser with data-anim="path.mp4|.webm|.gif".
+  // Desktop: plays on hover. Phones/tablets (no hover): plays automatically while the
+  // teaser is near the middle of the screen, and a tap toggles it.
+  // Clips are only loaded the first time they are needed, so the page stays light.
+  (function () {
+    var touch = window.matchMedia('(hover: none)').matches;
+    var boxes = document.querySelectorAll('.teaser[data-anim]');
+
+    function setup(box) {
+      var src = box.dataset.anim, el = null;
+      box.classList.add('has-anim');
+      function load() {
+        if (el) return;
+        if (/\.gif(\?|$)/i.test(src)) {
+          el = document.createElement('img');
+        } else {
+          el = document.createElement('video');
+          el.muted = true; el.loop = true; el.playsInline = true;
+          el.setAttribute('muted', ''); el.setAttribute('playsinline', '');
+          el.preload = 'auto';
+        }
+        el.src = src; el.className = 'anim';
+        box.appendChild(el);
+      }
+      box.play = function (restart) {
+        load();
+        box.classList.add('playing');
+        if (el.play) { if (restart) el.currentTime = 0; el.play().catch(function () {}); }
+      };
+      box.stop = function () {
+        box.classList.remove('playing');
+        if (el && el.pause) el.pause();
+      };
+    }
+
+    boxes.forEach(setup);
+
+    if (!touch) {
+      boxes.forEach(function (box) {
+        box.addEventListener('mouseenter', function () { box.play(true); });
+        box.addEventListener('mouseleave', function () { box.stop(); });
+      });
+      return;
+    }
+
+    // Touch devices: autoplay the teasers in the middle band of the screen.
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.target.dataset.manual) return;
+          if (e.isIntersecting) e.target.play(false); else e.target.stop();
+        });
+      }, { rootMargin: '-30% 0px -30% 0px', threshold: 0 });
+      boxes.forEach(function (box) { io.observe(box); });
+    }
+    boxes.forEach(function (box) {
+      box.addEventListener('click', function () {
+        box.dataset.manual = '1';
+        if (box.classList.contains('playing')) box.stop(); else box.play(false);
+      });
+    });
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+:root {
+  --text: #222;
+  --muted: #666;
+  --link: #1772d0;
+  --link-hover: #f09228;
+  --highlight: #fffbea;
+  --rule: #e5e5e5;
+  --bg: #fff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+main {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 40px 20px 30px;
+}
+
+a { color: var(--link); text-decoration: none; }
+a:hover, a:focus { color: var(--link-hover); }
+
+h1 {
+  font-size: 34px;
+  font-weight: 400;
+  margin: 0 0 14px;
+  text-align: center;
+}
+h1 .cn {
+  font-family: 'LXGW WenKai TC', 'Kaiti SC', 'STKaiti', 'KaiTi', serif;
+  font-size: 28px;
+  margin-left: 6px;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: 400;
+  margin: 36px 0 12px;
+}
+
+section > p, .intro p { margin: 0 0 12px; }
+
+/* ---------- Intro ---------- */
+.intro {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+.intro-text { flex: 1; }
+.intro-photo { flex: 0 0 240px; }
+.intro-photo img {
+  width: 100%;
+  border-radius: 14%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+.links { text-align: center; margin-top: 16px !important; }
+.photo-credit { margin: 6px 0 0; text-align: center; font-size: 12px; color: var(--muted); }
+
+/* ---------- News / lists ---------- */
+.news, .cv { list-style: none; padding: 0; margin: 0; }
+.news li, .cv li { margin: 4px 0; padding-left: 92px; text-indent: -92px; }
+.date {
+  display: inline-block;
+  width: 88px;
+  text-indent: 0;
+  color: var(--muted);
+}
+
+.note { color: var(--muted); font-size: 14px; }
+.hl { background: var(--highlight); padding: 1px 5px; border-radius: 6px; }
+
+/* ---------- Publications ---------- */
+.pub {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  padding: 16px 14px;
+  border-radius: 14px;
+}
+.pub.highlight { background: var(--highlight); }
+
+.teaser {
+  position: relative;
+  flex: 0 0 200px;
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  overflow: hidden;
+}
+.teaser img, .teaser .anim {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 12px;
+}
+.teaser img {
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .08), 0 2px 8px rgba(0, 0, 0, .06);
+}
+.teaser .anim {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: auto;
+  height: auto;
+  max-width: calc(100% - 8px);
+  max-height: calc(100% - 8px);
+  opacity: 0;
+  transition: opacity .2s;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .08), 0 2px 8px rgba(0, 0, 0, .06);
+}
+.teaser > img:not(.anim) { transition: opacity .2s; }
+.teaser.playing > img:not(.anim) { opacity: 0; }
+.teaser.playing .anim { opacity: 1; }
+.teaser.has-anim::after {
+  content: '▶';
+  position: absolute;
+  right: 4px;
+  bottom: 2px;
+  font-size: 10px;
+  color: #999;
+}
+.teaser.playing::after { display: none; }
+
+.pub-text { flex: 1; min-width: 0; }
+.pub .title { font-weight: 700; font-size: 16px; }
+.pub .authors { margin-top: 2px; }
+.pub .venue { margin-top: 2px; }
+.pub .award { color: #c0392b; font-weight: 700; }
+.pub .plinks { margin-top: 2px; }
+.pub .tldr { margin: 6px 0 0; color: #444; font-size: 14px; }
+
+footer {
+  margin-top: 48px;
+  text-align: right;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 640px) {
+  main { padding: 24px 16px; }
+  .intro { flex-direction: column-reverse; gap: 16px; }
+  .intro-photo { flex-basis: auto; width: 160px; }
+  .pub { flex-direction: column; align-items: stretch; gap: 10px; padding: 14px 8px; }
+  .teaser { flex-basis: auto; height: 180px; }
+  .news li, .cv li { padding-left: 0; text-indent: 0; }
+  .date { width: auto; margin-right: 6px; }
+}
