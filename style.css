@@ -136,6 +136,8 @@ section > p, .intro p { margin: 0 0 12px; }
 .pub-text { flex: 1; min-width: 0; }
 .pub .title { font-weight: 700; font-size: 16px; }
 .pub .authors { margin-top: 2px; }
+.pub .authors a { color: inherit; }
+.pub .authors a:hover, .pub .authors a:focus { color: inherit; text-decoration: underline; }
 .pub .venue { margin-top: 2px; }
 .pub .award { color: #c0392b; font-weight: 700; }
 .pub .plinks { margin-top: 2px; }
